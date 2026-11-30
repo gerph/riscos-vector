@@ -1,3 +1,4 @@
 **/c/* gitlab-language=c
 VersionNum gitlab-language=c linguist-language=c
 c/* gitlab-language=c linguist-language=c
+*,fe1 gitlab-language=make linguist-language=makefile
